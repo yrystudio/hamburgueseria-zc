@@ -1,0 +1,3 @@
+Web de Hamburguesería ZC (La Laguna) · YRY
+- La carta se cambia en app.js (CARTA): nombre, precio, ingredientes.
+- El horario se cambia en app.js (HORARIO).
