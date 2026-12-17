@@ -139,11 +139,11 @@
   /* ---------- TEXTOS ---------- */
   var T = {
     es: {},
-    en: { rTop: 'Review', nCarta: 'Menu', nRes: 'Reviews', nDonde: 'Find us', tag: 'Burgers · Kebab · Loaded fries', h1: 'Burgers, kebabs and loaded fries in La Laguna', lead: 'Burgers, kebab dürüm, croissants, baguettes, hot dogs, loaded fries and plant-based options. Eat in or take away, from 5 pm.', bCarta: 'See the menu', bLlegar: 'Directions', bLlamar: 'Call', bUber: 'Order delivery on Uber Eats', cCap: 'Our menu', cT: 'The menu', nota: 'Allergies or intolerances? Ask us and we will tell you the allergens in each dish.', rT: 'Did you enjoy it?', rD: 'Your opinion helps us a lot. Leave us a Google review, it only takes a minute.', rB: 'Write a review', rV: 'Read the reviews', dCap: 'See you soon', dT: 'Find us', telD: 'Call and order to pick up', hT: 'Opening hours', abierto: 'Open now · until ', cerrado: 'Closed now', abre: 'Opens ', hoy: 'today at ', dia: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], closed: 'Closed' },
-    fr: { rTop: 'Avis', nCarta: 'Carte', nRes: 'Avis', nDonde: 'Nous trouver', tag: 'Burgers · Kebab · Frites garnies', h1: 'Burgers, kebabs et frites garnies à La Laguna', lead: 'Burgers, kebab dürüm, croissants, sandwichs, hot-dogs, frites garnies et options végétales. Sur place ou à emporter, dès 17 h.', bCarta: 'Voir la carte', bLlegar: 'Itinéraire', bLlamar: 'Appeler', bUber: 'Livraison avec Uber Eats', cCap: 'Notre carte', cT: 'La carte', nota: 'Allergies ou intolérances ? Demandez-nous les allergènes de chaque plat.', rT: 'Vous avez aimé ?', rD: 'Votre avis nous aide beaucoup. Laissez-nous un avis sur Google, cela ne prend qu’une minute.', rB: 'Écrire un avis', rV: 'Lire les avis', dCap: 'À bientôt', dT: 'Nous trouver', telD: 'Appelez pour commander à emporter', hT: 'Horaires', abierto: 'Ouvert · jusqu’à ', cerrado: 'Fermé', abre: 'Ouvre ', hoy: 'aujourd’hui à ', dia: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'], closed: 'Fermé' },
-    de: { rTop: 'Bewerten', nCarta: 'Speisekarte', nRes: 'Bewertungen', nDonde: 'Anfahrt', tag: 'Burger · Kebab · Loaded Fries', h1: 'Burger, Kebab und Loaded Fries in La Laguna', lead: 'Burger, Kebab Dürüm, Croissants, Baguettes, Hotdogs, Loaded Fries und vegetarische Gerichte. Vor Ort oder zum Mitnehmen, ab 17 Uhr.', bCarta: 'Speisekarte ansehen', bLlegar: 'Route', bLlamar: 'Anrufen', bUber: 'Lieferung über Uber Eats', cCap: 'Unsere Karte', cT: 'Speisekarte', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie uns nach den Allergenen jedes Gerichts.', rT: 'Hat es Ihnen geschmeckt?', rD: 'Ihre Meinung hilft uns sehr. Hinterlassen Sie uns eine Google-Bewertung, es dauert nur eine Minute.', rB: 'Bewertung schreiben', rV: 'Bewertungen lesen', dCap: 'Bis bald', dT: 'Anfahrt', telD: 'Anrufen und zum Abholen bestellen', hT: 'Öffnungszeiten', abierto: 'Jetzt geöffnet · bis ', cerrado: 'Jetzt geschlossen', abre: 'Öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
+    en: { rTop: 'Review', nCarta: 'Menu', nRes: 'Reviews', nDonde: 'Find us', tag: 'Burgers · Kebab · Loaded fries', h1a: 'Burgers, kebabs and loaded fries', h1b: 'in La Laguna', ph: 'Search the menu…', vacio: 'No dish matches that name.', lead: 'Burgers, kebab dürüm, croissants, baguettes, hot dogs, loaded fries and plant-based options. Eat in or take away, from 5 pm.', bCarta: 'See the menu', bLlegar: 'Directions', bLlamar: 'Call', bUber: 'Order delivery on Uber Eats', cCap: 'Our menu', cT: 'The menu', nota: 'Allergies or intolerances? Ask us and we will tell you the allergens in each dish.', rT: 'Did you enjoy it?', rD: 'Your opinion helps us a lot. Leave us a Google review, it only takes a minute.', rB: 'Write a review', rV: 'Read the reviews', dCap: 'See you soon', dT: 'Find us', telD: 'Call and order to pick up', hT: 'Opening hours', abierto: 'Open now · until ', cerrado: 'Closed now', abre: 'Opens ', hoy: 'today at ', dia: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], closed: 'Closed' },
+    fr: { rTop: 'Avis', nCarta: 'Carte', nRes: 'Avis', nDonde: 'Nous trouver', tag: 'Burgers · Kebab · Frites garnies', h1a: 'Burgers, kebabs et frites garnies', h1b: 'à La Laguna', ph: 'Chercher dans la carte…', vacio: 'Aucun plat ne correspond.', lead: 'Burgers, kebab dürüm, croissants, sandwichs, hot-dogs, frites garnies et options végétales. Sur place ou à emporter, dès 17 h.', bCarta: 'Voir la carte', bLlegar: 'Itinéraire', bLlamar: 'Appeler', bUber: 'Livraison avec Uber Eats', cCap: 'Notre carte', cT: 'La carte', nota: 'Allergies ou intolérances ? Demandez-nous les allergènes de chaque plat.', rT: 'Vous avez aimé ?', rD: 'Votre avis nous aide beaucoup. Laissez-nous un avis sur Google, cela ne prend qu’une minute.', rB: 'Écrire un avis', rV: 'Lire les avis', dCap: 'À bientôt', dT: 'Nous trouver', telD: 'Appelez pour commander à emporter', hT: 'Horaires', abierto: 'Ouvert · jusqu’à ', cerrado: 'Fermé', abre: 'Ouvre ', hoy: 'aujourd’hui à ', dia: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'], closed: 'Fermé' },
+    de: { rTop: 'Bewerten', nCarta: 'Speisekarte', nRes: 'Bewertungen', nDonde: 'Anfahrt', tag: 'Burger · Kebab · Loaded Fries', h1a: 'Burger, Kebab und Loaded Fries', h1b: 'in La Laguna', ph: 'Speisekarte durchsuchen…', vacio: 'Kein Gericht gefunden.', lead: 'Burger, Kebab Dürüm, Croissants, Baguettes, Hotdogs, Loaded Fries und vegetarische Gerichte. Vor Ort oder zum Mitnehmen, ab 17 Uhr.', bCarta: 'Speisekarte ansehen', bLlegar: 'Route', bLlamar: 'Anrufen', bUber: 'Lieferung über Uber Eats', cCap: 'Unsere Karte', cT: 'Speisekarte', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie uns nach den Allergenen jedes Gerichts.', rT: 'Hat es Ihnen geschmeckt?', rD: 'Ihre Meinung hilft uns sehr. Hinterlassen Sie uns eine Google-Bewertung, es dauert nur eine Minute.', rB: 'Bewertung schreiben', rV: 'Bewertungen lesen', dCap: 'Bis bald', dT: 'Anfahrt', telD: 'Anrufen und zum Abholen bestellen', hT: 'Öffnungszeiten', abierto: 'Jetzt geöffnet · bis ', cerrado: 'Jetzt geschlossen', abre: 'Öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
   };
-  var ES = { abierto: 'Abierto ahora · hasta las ', cerrado: 'Cerrado ahora', abre: 'Abre ', hoy: 'hoy a las ', dia: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'], closed: 'Cerrado' };
+  var ES = { ph: 'Busca en la carta…', abierto: 'Abierto ahora · hasta las ', cerrado: 'Cerrado ahora', abre: 'Abre ', hoy: 'hoy a las ', dia: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'], closed: 'Cerrado' };
   var LANGS = ['es', 'en', 'fr', 'de'];
 
   var $ = function (s) { return document.querySelector(s); };
@@ -164,6 +164,7 @@
     document.querySelectorAll('[data-i]').forEach(function (el) {
       var k = el.dataset.i; el.textContent = (L !== 'es' && T[L][k]) ? T[L][k] : ORIG[k];
     });
+    $('#buscar').placeholder = tx('ph');
     document.querySelectorAll('.langs button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.l === L)); });
   }
 
@@ -205,7 +206,21 @@
     est.querySelector('span').textContent = msg;
   }
 
-  function todo() { textos(); carta(); horario(); }
+  function filtrar() {
+    var q = $('#buscar').value.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''), n = 0;
+    document.querySelectorAll('#menu .cat').forEach(function (c) {
+      var v = 0;
+      c.querySelectorAll('.it').forEach(function (it) {
+        var t = it.textContent.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+        var ok = !q || t.indexOf(q) >= 0; it.style.display = ok ? '' : 'none'; if (ok) v++;
+      });
+      c.style.display = v ? '' : 'none'; n += v;
+    });
+    $('#vacio').style.display = n ? 'none' : 'block';
+  }
+  $('#buscar').addEventListener('input', filtrar);
+
+  function todo() { textos(); carta(); horario(); filtrar(); }
   todo();
   setInterval(horario, 60000);
 
