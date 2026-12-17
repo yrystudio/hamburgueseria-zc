@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Hamburguesería ZC · La Laguna · Carta, horario y cómo llegar</title>
 <meta name="description" content="Hamburguesería ZC en la Avenida Pablo Iglesias 4, La Laguna (Tenerife). Hamburguesas, kebab dürüm, croissants, bocadillos, perritos, papas locas y opciones vegetales. Llámanos al 922 97 45 02.">
-<meta name="theme-color" content="#14110E">
+<meta name="theme-color" content="#080B1C">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self'; frame-src https://www.google.com https://maps.google.com; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <script src="intro.js"></script>
@@ -18,7 +18,7 @@
 <style>
 @font-face{font-family:Anton;src:url(fuentes/anton.ttf) format("truetype");font-display:swap}
 @font-face{font-family:DMS;src:url(fuentes/dmsans.woff) format("woff");font-weight:100 900;font-display:swap}
-:root{--bg:#14110E;--bg2:#1D1915;--card:#221D18;--line:#342D26;--tx:#FFF5E6;--mut:#C2B6A6;--dim:#8C8174;--mos:#FFC23D;--rojo:#E63B2E;--osc:#1A1410}
+:root{--bg:#080B1C;--bg2:#10152E;--card:#141A38;--line:#232B52;--tx:#F2F5FF;--mut:#AEB6D6;--dim:#7680A8;--mos:#5FA8FF;--rojo:#6D3BFF;--osc:#060A20}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 DMS,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
@@ -30,13 +30,14 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .an{font-family:Anton,Impact,"Arial Black",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em}
 
 /* sello ZC */
-.sello{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:var(--mos);color:var(--osc);position:relative}
-.sello::before{content:"";position:absolute;inset:6%;border-radius:50%;border:3px dotted rgba(26,20,16,.55)}
+.sello{display:grid;place-items:center;aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,#7CC0FF,#5FA8FF 45%,#6D3BFF);color:var(--osc);position:relative}
+.sello::before{content:"";position:absolute;inset:6%;border-radius:50%;border:3px solid rgba(255,255,255,.85)}
 .sello b{font:400 1em/1 Anton,Impact,sans-serif;letter-spacing:.03em;position:relative;top:-.04em}
-.sello i{position:absolute;left:28%;right:28%;bottom:24%;height:.07em;min-height:3px;border-radius:9px;background:var(--rojo)}
+.sello b{font-style:italic;color:#fff;text-shadow:0 .04em 0 rgba(6,10,32,.45)}
+.sello i{position:absolute;left:28%;right:28%;bottom:24%;height:.07em;min-height:3px;border-radius:9px;background:#fff}
 
 /* cabecera */
-.top{position:sticky;top:0;z-index:30;background:rgba(20,17,14,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top{position:sticky;top:0;z-index:30;background:rgba(8,11,28,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
 .brand{display:flex;align-items:center;gap:10px;font-size:20px}
 .brand .sello{width:38px;font-size:16px}
@@ -44,7 +45,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .nav{display:flex;gap:28px;font-size:14px;color:var(--mut)}
 .nav a:hover{color:var(--tx)}
 .tr{display:flex;align-items:center;gap:10px}
-.rtop{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:99px;border:1px solid rgba(255,194,61,.45);font-size:13px;font-weight:700;white-space:nowrap}
+.rtop{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:99px;border:1px solid rgba(95,168,255,.45);font-size:13px;font-weight:700;white-space:nowrap}
 .rtop svg{width:15px;height:15px;color:var(--mos)}
 .langs{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden}
 .langs button{padding:6px 10px;font-size:12px;font-weight:700;color:var(--dim)}
@@ -52,8 +53,10 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* portada */
 .hero{position:relative;text-align:center;padding:44px 0 64px;overflow:hidden}
-.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:repeating-linear-gradient(-45deg,var(--mos) 0 14px,var(--osc) 14px 28px);opacity:.9}
-.hero .sello{width:min(190px,46vw);font-size:min(84px,20vw);margin:0 auto 22px;box-shadow:0 18px 50px rgba(255,194,61,.18);animation:sube 1s cubic-bezier(.2,.7,.2,1) both}
+.hero::before{content:"";position:absolute;left:50%;top:-30%;width:900px;max-width:150vw;aspect-ratio:1;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(95,168,255,.16),rgba(109,59,255,.08) 55%,transparent);pointer-events:none}
+.hero .wrap{position:relative}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,transparent,var(--mos),var(--rojo),transparent)}
+.hero .sello{width:min(190px,46vw);font-size:min(84px,20vw);margin:0 auto 22px;box-shadow:0 18px 50px rgba(95,168,255,.18);animation:sube 1s cubic-bezier(.2,.7,.2,1) both}
 .hero .tag{color:var(--mos)}
 .hero h1{font-size:clamp(40px,7vw,78px);line-height:.98;margin:12px auto 16px;max-width:900px}
 .hero h1 em{font-style:normal;color:var(--mos)}
@@ -63,6 +66,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .btn:hover{transform:translateY(-2px);border-color:var(--mos)}
 .btn-a{background:var(--mos);color:var(--osc);border-color:var(--mos)}
 .btn-r{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.igic{color:var(--dim);font-size:13px;text-align:center;margin:0 0 4px}
 .estado{display:inline-flex;align-items:center;gap:8px;margin-top:24px;font-size:14px;color:var(--mut)}
 .estado i{width:8px;height:8px;border-radius:50%;background:var(--dim)}
 .estado.abierto i{background:#5BD68A;box-shadow:0 0 0 4px rgba(91,214,138,.15)}
@@ -77,18 +81,22 @@ section{padding:80px 0 0}
 .hd h2{font-size:clamp(40px,6vw,64px);line-height:1;margin:8px 0 0}
 
 /* carta */
-.tabs{position:sticky;top:62px;z-index:20;background:rgba(20,17,14,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 0;margin-bottom:26px;border-bottom:1px solid var(--line)}
+.tabs{position:sticky;top:62px;z-index:20;background:rgba(8,11,28,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:12px 0;margin-bottom:26px;border-bottom:1px solid var(--line)}
 .tabs .in{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:0 22px;max-width:1120px;margin:0 auto}
 .tabs .in::-webkit-scrollbar{display:none}
 .tabs button{flex:none;padding:9px 16px;border-radius:12px;border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--mut);white-space:nowrap}
 .tabs button[aria-pressed=true]{background:var(--mos);color:var(--osc);border-color:var(--mos)}
 .cat{margin:0 0 46px}
 .cat h3{font:400 34px/1 Anton,Impact,sans-serif;text-transform:uppercase;margin:0 0 8px;display:flex;align-items:center;gap:14px}
-.cat h3::after{content:"";flex:1;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--rojo),transparent)}
+.cat h3 small{order:2}
+.cat h3::after{order:1;content:"";flex:1;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--rojo),transparent)}
 .items{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
 .it{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px dashed var(--line)}
 .it b{font-weight:700;font-size:16px}
 .it p{margin:3px 0 0;color:var(--mut);font-size:14px;line-height:1.5}
+.prs{flex:none;display:flex;gap:6px;align-self:flex-start}
+.it .pr.m{background:transparent;color:var(--mos);border:1px solid var(--mos)}
+.cat h3 small{font:600 13px DMS,sans-serif;color:var(--dim);text-transform:none}
 .it .pr{flex:none;align-self:flex-start;font:400 19px/1 Anton,Impact,sans-serif;color:var(--osc);background:var(--mos);padding:6px 9px 5px;border-radius:8px;white-space:nowrap;transform:rotate(-2deg)}
 .xtra{margin:12px 0 0;color:var(--mos);font-size:14px;font-weight:600}
 .nota{color:var(--dim);font-size:13px;text-align:center;margin-top:6px}
@@ -173,7 +181,7 @@ footer .sello{width:64px;font-size:26px;margin:0 auto 14px}
  <div class="sello" role="img" aria-label="Hamburguesería ZC"><b>ZC</b><i></i></div>
  <span class="cap tag" data-i="tag">Hamburguesas · Kebab · Papas locas</span>
  <h1 class="an" data-i="h1">Hamburguesas, kebabs y papas locas en La Laguna</h1>
- <p data-i="lead">Hamburguesas, kebab dürüm, croissants, bocadillos, perritos, papas locas y opciones vegetales de falafel. Para comer aquí o para llevar, desde las 17:00.</p>
+ <p data-i="lead">Hamburguesas, kebab dürüm, croissants, bocadillos, perritos, papas locas y opciones vegetales. Para comer aquí o para llevar, desde las 17:00.</p>
  <div class="actions">
   <a class="btn btn-a" href="#carta"><svg class="ic"><use href="#i-menu"/></svg><span data-i="bCarta">Ver la carta</span></a>
   <a class="btn btn-r" href="tel:+34922974502"><svg class="ic"><use href="#i-tel"/></svg><span>922 97 45 02</span></a>
@@ -187,6 +195,7 @@ footer .sello{width:64px;font-size:26px;margin:0 auto 14px}
  <div class="wrap hd rv"><span class="cap" data-i="cCap">Nuestra carta</span><h2 class="an" data-i="cT">La carta</h2></div>
  <div class="tabs"><div class="in" id="tabs"></div></div>
  <div class="wrap" id="menu"></div>
+ <p class="wrap igic">IGIC incluido</p>
  <p class="wrap nota" data-i="nota">¿Alergias o intolerancias? Pregúntanos y te informamos de los alérgenos de cada plato.</p>
 </section>
 
@@ -232,6 +241,6 @@ footer .sello{width:64px;font-size:26px;margin:0 auto 14px}
  <a href="https://www.google.com/maps/search/?api=1&amp;query=Hamburgueser%C3%ADa%20ZC%20La%20Laguna&amp;query_place_id=ChIJh8IGOlXNQQwRalphivWLlPQ" target="_blank" rel="noopener"><svg class="ic"><use href="#i-map"/></svg><span data-i="bLlegar">Cómo llegar</span></a>
 </nav>
 
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

@@ -42,113 +42,106 @@
     salsas: ['salsas', 'sauces', 'sauces', 'Soßen'],
     ket: ['kétchup', 'ketchup', 'ketchup', 'Ketchup'],
     most: ['mostaza', 'mustard', 'moutarde', 'Senf'],
+    mechada: ['carne mechada', 'shredded beef', 'bœuf effiloché', 'gezupftes Rindfleisch'],
+    mechP: ['mechada o pollo', 'shredded beef or chicken', 'bœuf effiloché ou poulet', 'Pulled Beef oder Hähnchen'],
+    platano: ['plátano', 'banana', 'banane', 'Banane'],
+    splat: ['salsa de plátano', 'banana sauce', 'sauce banane', 'Bananensoße'],
+    qblanco: ['queso blanco', 'white cheese', 'fromage blanc', 'Weißkäse'],
+    soja: ['carne de soja', 'soy patty', 'steak de soja', 'Soja-Patty'],
+    kebabS: ['carne de kebab de soja', 'soy kebab meat', 'kebab de soja', 'Soja-Kebab'],
+    salchV: ['salchicha vegetal', 'plant-based sausage', 'saucisse végétale', 'vegane Wurst'],
+    u4: ['4 unidades', '4 pieces', '4 pièces', '4 Stück'],
+    u5: ['5 unidades', '5 pieces', '5 pièces', '5 Stück'],
     u6: ['6 unidades', '6 pieces', '6 pièces', '6 Stück'],
     u8: ['8 unidades', '8 pieces', '8 pièces', '8 Stück']
   };
 
   /* ---------- CARTA ----------
-     [nombre, precio, ingredientes (claves de ING) o texto en 4 idiomas] */
+     [nombre, precio, ingredientes (claves de ING) o texto en 4 idiomas, ½ ración] · IGIC incluido */
   var CARTA = [
     { id: 'hamb', n: ['Hamburguesas', 'Burgers', 'Burgers', 'Burger'], it: [
-      ['Hamburguesa Normal', 5.70, 'tp ceb lech tomate queso salsas'],
-      ['Hamburguesa Especial', 6.20, 'tp ceb lech tomate queso huevo bacon salsas'],
-      ['Hamburguesa Tropical', 6.20, 'tp ceb lech tomate pina queso salsas'],
-      ['Hamburguesa Kebab', 6.20, 'kebab ceb lech tomate queso salsas'],
-      ['Hamburguesa Kebab Tropical', 6.20, 'kebab queso ceb tomate pina lech'],
-      ['Hamburguesa Kebab Especial', 6.50, 'kebab ceb lech tomate queso huevo bacon salsas'],
-      ['Hamburguesa ZC', 6.60, 'tp polloD cebC huevo queso salsas']
+      ['Normal', 4.20, 'tp ceb lech tomate queso salsas'],
+      ['Especial', 4.50, 'tp ceb lech tomate queso huevo bacon salsas'],
+      ['Kebab', 4.50, 'kebab ceb lech tomate queso salsas'],
+      ['Tropical', 4.50, 'tp ceb lech tomate pina queso salsas'],
+      ['Kebab especial', 4.80, 'kebab ceb lech tomate queso huevo bacon salsas'],
+      ['ZC', 4.90, 'tp mechada cebC huevo queso salsas'],
+      ['Plátano', 6.90, 'tp ceb cebF platano qblanco huevo splat']
     ] },
     { id: 'keb', n: ['Kebab dürüm', 'Kebab dürüm', 'Kebab dürüm', 'Kebab Dürüm'], it: [
-      ['Kebab Normal', 7.40, 'kebab ceb lech col tomate guind yog'],
-      ['Kebab Especial', 7.80, 'kebab ceb lech col tomate huevo queso guind yog'],
-      ['Kebab ZC', 7.90, 'kebab ceb lech col tomate feta guind yog'],
-      ['Kebab Súper ZC', 8.30, 'kebab ceb granada feta lech col tomate guind yog']
-    ], x: ['Papas dentro del kebab: +1,50 €', 'Fries inside the kebab: +€1.50', 'Frites dans le kebab : +1,50 €', 'Pommes im Kebab: +1,50 €'] },
-    { id: 'cro', n: ['Croissants', 'Croissants', 'Croissants', 'Croissants'], it: [
-      ['Croissant Mixto', 5.70, 'jamon queso'],
-      ['Croissant Pollo', 6.40, 'pollo ceb lech tomate queso salsas'],
-      ['Croissant Pollo Especial', 6.60, 'pollo ceb lech tomate queso huevo bacon salsas'],
-      ['Croissant ZC', 7.00, 'kebab ceb lech tomate queso salsas'],
-      ['Croissant ZC Especial', 7.30, 'kebab ceb lech tomate queso huevo bacon salsas'],
-      ['Croissant Súper ZC', 9.20, 'pollo lomo kebab ceb lech tomate queso huevo bacon salsas']
+      ['Dürüm normal', 5.50, 'kebab ceb lech col tomate guind yog'],
+      ['Dürüm especial', 5.80, 'kebab ceb lech col tomate huevo queso guind yog'],
+      ['Dürüm ZC', 5.90, 'kebab ceb lech col tomate feta guind yog'],
+      ['Dürüm súper ZC', 6.20, 'kebab ceb granada feta lech col tomate']
     ] },
-    { id: 'boc', n: ['Bocadillos', 'Baguettes', 'Sandwichs baguette', 'Baguettes'], it: [
-      ['Bocadillo Mixto', 5.70, 'jamon queso'],
-      ['Bocadillo Pollo', 6.40, 'pollo ceb lech tomate queso salsas'],
-      ['Bocadillo Pollo Especial', 6.60, 'pollo ceb lech tomate queso huevo bacon salsas'],
-      ['Bocadillo ZC', 7.00, 'kebab ceb lech tomate queso salsas'],
-      ['Bocadillo ZC Especial', 7.30, 'kebab ceb lech tomate queso huevo bacon salsas'],
-      ['Bocadillo Súper ZC', 9.20, 'pollo lomo kebab ceb lech tomate queso huevo bacon salsas']
+    { id: 'papas', n: ['Papas', 'Loaded fries', 'Frites garnies', 'Loaded Fries'], s: ['ración · ½ ración', 'portion · half', 'portion · demi', 'Portion · halbe'], it: [
+      ['Locas', 4.20, 'salsas', 2.90],
+      ['Mixtas', 5.20, 'jamon queso salsas', 3.50],
+      ['Especiales', 6.20, 'jamon queso mechP salsas', 4.20],
+      ['ZC', 7.40, 'jamon queso kebab pollo salch salsas', 4.70],
+      ['Súper ZC', 8.20, 'jamon queso kebab mechada lomo huevo salch salsas', 5.20]
+    ] },
+    { id: 'cro', n: ['Croissants', 'Croissants', 'Croissants', 'Croissants'], it: [
+      ['Mixto', 3.40, 'jamon queso'],
+      ['Pollo', 4.40, 'pollo ceb lech tomate queso salsas'],
+      ['Mechada', 4.40, 'mechada ceb lech tomate queso salsas'],
+      ['Lomo', 4.40, 'lomo ceb lech tomate queso salsas'],
+      ['Pollo especial', 4.60, 'pollo ceb lech tomate queso huevo bacon salsas'],
+      ['Mechada especial', 4.60, 'mechada ceb lech tomate queso huevo bacon salsas'],
+      ['Lomo especial', 4.60, 'lomo lech tomate queso huevo bacon salsas'],
+      ['ZC', 4.80, 'kebab ceb lech tomate queso salsas'],
+      ['ZC especial', 5.10, 'kebab ceb lech tomate queso huevo bacon salsas'],
+      ['Súper ZC', 6.50, 'pollo lomo kebab ceb lech tomate queso huevo bacon salsas']
     ] },
     { id: 'per', n: ['Perritos', 'Hot dogs', 'Hot-dogs', 'Hotdogs'], it: [
-      ['Perrito Normal', 3.50, 'ceb salsas'],
-      ['Perrito Especial', 3.80, 'cebF qrall salsas'],
-      ['Perrito ZC', 4.00, 'ceb2 jamon qrall salsas'],
-      ['Perrito Súper ZC', 4.80, 'ceb kebab qrall salsas'],
-      ['Perrito Normal doble', 4.80, 'salch2 ket most ceb'],
-      ['Perrito Especial doble', 5.10, 'salch2 ket most qrall cebF']
-    ] },
-    { id: 'papas', n: ['Papas', 'Loaded fries', 'Frites garnies', 'Loaded Fries'], it: [
-      ['Papas Locas', 6.70, 'salsas'],
-      ['Papas Mixtas', 8.10, 'jamon queso salsas'],
-      ['Papas Especiales', 9.40, 'jamon queso pollo salsas'],
-      ['Papas ZC', 10.90, 'jamon queso kebab pollo salch salsas'],
-      ['Papas Súper ZC', 11.90, 'jamon queso pollo kebab lomo huevo salch salsas']
-    ] },
-    { id: 'combo', n: ['Combos', 'Combos', 'Menus combo', 'Kombis'], it: [
-      ['Combo 1', 19.50, ['1 hamburguesa normal, 1 kebab normal y 1 papas locas.', '1 classic burger, 1 classic kebab and 1 loaded fries.', '1 burger classique, 1 kebab classique et 1 frites garnies.', '1 klassischer Burger, 1 klassischer Kebab und 1 Loaded Fries.']],
-      ['Combo 2', 24.70, ['6 tequeños, 6 aros de cebolla, 6 nuggets y 4 de pollo crujiente.', '6 tequeños, 6 onion rings, 6 nuggets and 4 crispy chicken pieces.', '6 tequeños, 6 rondelles d’oignon, 6 nuggets et 4 poulets croustillants.', '6 Tequeños, 6 Zwiebelringe, 6 Nuggets und 4 Crispy Chicken.']],
-      ['Combo 3', 16.50, ['Hamburguesa kebab, kebab dürüm normal y 8 aros de cebolla.', 'Kebab burger, classic kebab dürüm and 8 onion rings.', 'Burger kebab, kebab dürüm classique et 8 rondelles d’oignon.', 'Kebab-Burger, klassischer Kebab Dürüm und 8 Zwiebelringe.']],
-      ['Combo 4', 9.80, ['Postre a elegir y 5 tequeños de chocolate.', 'Dessert of your choice and 5 chocolate tequeños.', 'Dessert au choix et 5 tequeños au chocolat.', 'Dessert nach Wahl und 5 Schoko-Tequeños.']],
-      ['Combo 5', 13.50, ['5 empanadillas al curry, 5 rollitos de primavera y 8 crispy pop de pollo vegetal.', '5 curry pasties, 5 spring rolls and 8 plant-based crispy chicken pops.', '5 chaussons au curry, 5 rouleaux de printemps et 8 crispy pop de poulet végétal.', '5 Curry-Teigtaschen, 5 Frühlingsrollen und 8 vegane Crispy-Chicken-Pops.']],
-      ['Combo 6', 16.90, ['Perrito vegetal normal, kebab dürüm vegetal normal y bebida a elegir.', 'Plant-based hot dog, plant-based kebab dürüm and a drink of your choice.', 'Hot-dog végétal, kebab dürüm végétal et boisson au choix.', 'Veganer Hotdog, veganer Kebab Dürüm und ein Getränk nach Wahl.']]
+      ['Normal', 2.50, 'ceb salsas'],
+      ['Especial', 2.70, 'cebF qrall salsas'],
+      ['ZC', 2.90, 'ceb2 jamon qrall salsas'],
+      ['Súper ZC', 3.50, 'ceb kebab qrall salsas']
     ] },
     { id: 'veg', n: ['Vegetal', 'Plant-based', 'Végétal', 'Vegetarisch'], it: [
-      ['Hamburguesa Falafel Tropical', 6.10, ['Falafel especiado en pan con toque tropical.', 'Spiced falafel in a bun with a tropical touch.', 'Falafel épicé dans un pain, touche tropicale.', 'Gewürzter Falafel im Brötchen mit tropischer Note.']],
-      ['Hamburguesa Falafel Especial', 6.60, 'falafel queso ceb tomate huevo lech'],
-      ['Hamburguesa Falafel Tropical especial', 6.60, 'falafel queso ceb tomate pina lech'],
-      ['Hamburguesa Falafel', 6.80, 'falafel'],
-      ['Hamburguesa Falafel ZC', 8.10, 'falafel aritos huevo ensal queso'],
-      ['Kebab Dürüm Falafel', 8.10, 'falafel salsas'],
-      ['Kebab Falafel Especial', 8.30, ''],
-      ['Kebab Falafel Tropical', 8.30, ''],
-      ['Perrito Falafel Normal', 4.20, 'salchF'],
-      ['Perrito Falafel Especial', 4.40, 'salchF'],
-      ['Falafel', 5.90, ['6 bolitas de garbanzo y especias.', '6 chickpea and spice balls.', '6 boulettes de pois chiches et épices.', '6 Kichererbsenbällchen mit Gewürzen.']]
+      ['Empanadillas al curry', 3.50, 'u5'],
+      ['Rollitos de primavera', 3.50, 'u5'],
+      ['Bolitas de pollo vegetal', 3.20, 'u8'],
+      ['Perrito vegetal normal', 3.10, 'salchV ceb salsas'],
+      ['Perrito vegetal especial', 3.30, 'salchV cebF qrall salsas'],
+      ['Hamburguesa vegetal normal', 4.70, 'soja ceb lech tomate queso salsas'],
+      ['Hamburguesa vegetal especial', 4.90, 'soja ceb lech tomate queso huevo bacon salsas'],
+      ['Hamburguesa vegetal tropical', 4.90, 'soja pina ceb lech tomate queso salsas'],
+      ['Dürüm vegetal', 5.90, 'kebabS granada ceb lech col tomate guind']
     ] },
-    { id: 'extra', n: ['Para picar y extras', 'Sides & extras', 'À grignoter et extras', 'Beilagen & Extras'], it: [
-      ['Aros de cebolla', 4.90, 'u8'],
-      ['Salsa de yogur', 0.70, ''],
-      ['Salsa de queso', 0.70, ''],
-      ['Salsa chipotle', 0.70, ''],
-      ['Salsa mango picante', 0.70, ''],
-      ['Golosinas', 1.40, ['Pastillas de goma.', 'Gummy sweets.', 'Bonbons gélifiés.', 'Fruchtgummis.']]
+    { id: 'otros', n: ['Otros', 'Sides', 'À grignoter', 'Beilagen'], it: [
+      ['Nuggets de pollo', 4.20, 'u8'],
+      ['½ nuggets de pollo', 2.40, 'u4'],
+      ['Tequeños de queso blanco o chocolate', 5.40, 'u6'],
+      ['Aritos de cebolla', 3.50, 'u8']
     ] },
-    { id: 'post', n: ['Postre casero', 'Homemade dessert', 'Dessert maison', 'Hausgemachtes Dessert'], it: [
-      ['Crema de yogur con tocino de cielo', 4.70, ['Crema de yogur suave y cremosa con tocino de cielo.', 'Smooth, creamy yoghurt cream with “tocino de cielo” egg custard.', 'Crème de yaourt onctueuse avec « tocino de cielo » (flan aux œufs).', 'Cremige Joghurtcreme mit „Tocino de cielo“ (Eierflan).']]
+    { id: 'post', n: ['Postres caseros', 'Homemade desserts', 'Desserts maison', 'Hausgemachte Desserts'], it: [
+      ['Polvito uruguayo', 3.50, ''],
+      ['Tarta de limón', 3.50, ''],
+      ['Tarta de Oreo', 3.50, ''],
+      ['Tarta de Lotus', 3.50, ''],
+      ['Tarta de queso', 3.50, ''],
+      ['Bounty', 3.50, ''],
+      ['Maracuyá', 3.50, ''],
+      ['Kinder Bueno', 3.50, '']
     ] },
     { id: 'beb', n: ['Bebidas', 'Drinks', 'Boissons', 'Getränke'], it: [
-      ['Agua', 1.30, ''],
-      ['Estrella Galicia', 1.60, ''],
-      ['Dorada', 1.80, ''],
-      ['Coca-Cola', 1.90, ''],
-      ['Coca-Cola Zero', 1.90, ''],
-      ['Fanta Naranja', 1.90, ''],
-      ['7Up', 1.90, ''],
-      ['Clipper', 1.90, ''],
-      ['Aquarius Naranja', 1.90, ''],
-      ['Nestea Mango Piña', 1.90, ''],
-      ['Coca-Cola 1,5 L', 3.25, ''],
-      ['Clipper 1,5 L', 3.25, '']
+      ['Agua', 1.00, ''],
+      ['Estrella Galicia', 1.20, ''],
+      ['Jugos', 1.30, ''],
+      ['Dorada', 1.40, ''],
+      ['Radler limón', 1.40, ''],
+      ['Refrescos de lata', 1.50, '']
     ] }
   ];
 
   /* ---------- TEXTOS ---------- */
   var T = {
     es: {},
-    en: { rTop: 'Review', nCarta: 'Menu', nRes: 'Reviews', nDonde: 'Find us', tag: 'Burgers · Kebab · Loaded fries', h1: 'Burgers, kebabs and loaded fries in La Laguna', lead: 'Burgers, kebab dürüm, croissants, baguettes, hot dogs, loaded fries and plant-based falafel options. Eat in or take away, from 5 pm.', bCarta: 'See the menu', bLlegar: 'Directions', bLlamar: 'Call', bUber: 'Order delivery on Uber Eats', cCap: 'Our menu', cT: 'The menu', nota: 'Allergies or intolerances? Ask us and we will tell you the allergens in each dish.', rT: 'Did you enjoy it?', rD: 'Your opinion helps us a lot. Leave us a Google review, it only takes a minute.', rB: 'Write a review', rV: 'Read the reviews', dCap: 'See you soon', dT: 'Find us', telD: 'Call and order to pick up', hT: 'Opening hours', abierto: 'Open now · until ', cerrado: 'Closed now', abre: 'Opens ', hoy: 'today at ', dia: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], closed: 'Closed' },
-    fr: { rTop: 'Avis', nCarta: 'Carte', nRes: 'Avis', nDonde: 'Nous trouver', tag: 'Burgers · Kebab · Frites garnies', h1: 'Burgers, kebabs et frites garnies à La Laguna', lead: 'Burgers, kebab dürüm, croissants, sandwichs, hot-dogs, frites garnies et options végétales au falafel. Sur place ou à emporter, dès 17 h.', bCarta: 'Voir la carte', bLlegar: 'Itinéraire', bLlamar: 'Appeler', bUber: 'Livraison avec Uber Eats', cCap: 'Notre carte', cT: 'La carte', nota: 'Allergies ou intolérances ? Demandez-nous les allergènes de chaque plat.', rT: 'Vous avez aimé ?', rD: 'Votre avis nous aide beaucoup. Laissez-nous un avis sur Google, cela ne prend qu’une minute.', rB: 'Écrire un avis', rV: 'Lire les avis', dCap: 'À bientôt', dT: 'Nous trouver', telD: 'Appelez pour commander à emporter', hT: 'Horaires', abierto: 'Ouvert · jusqu’à ', cerrado: 'Fermé', abre: 'Ouvre ', hoy: 'aujourd’hui à ', dia: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'], closed: 'Fermé' },
-    de: { rTop: 'Bewerten', nCarta: 'Speisekarte', nRes: 'Bewertungen', nDonde: 'Anfahrt', tag: 'Burger · Kebab · Loaded Fries', h1: 'Burger, Kebab und Loaded Fries in La Laguna', lead: 'Burger, Kebab Dürüm, Croissants, Baguettes, Hotdogs, Loaded Fries und vegetarische Falafel-Gerichte. Vor Ort oder zum Mitnehmen, ab 17 Uhr.', bCarta: 'Speisekarte ansehen', bLlegar: 'Route', bLlamar: 'Anrufen', bUber: 'Lieferung über Uber Eats', cCap: 'Unsere Karte', cT: 'Speisekarte', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie uns nach den Allergenen jedes Gerichts.', rT: 'Hat es Ihnen geschmeckt?', rD: 'Ihre Meinung hilft uns sehr. Hinterlassen Sie uns eine Google-Bewertung, es dauert nur eine Minute.', rB: 'Bewertung schreiben', rV: 'Bewertungen lesen', dCap: 'Bis bald', dT: 'Anfahrt', telD: 'Anrufen und zum Abholen bestellen', hT: 'Öffnungszeiten', abierto: 'Jetzt geöffnet · bis ', cerrado: 'Jetzt geschlossen', abre: 'Öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
+    en: { rTop: 'Review', nCarta: 'Menu', nRes: 'Reviews', nDonde: 'Find us', tag: 'Burgers · Kebab · Loaded fries', h1: 'Burgers, kebabs and loaded fries in La Laguna', lead: 'Burgers, kebab dürüm, croissants, baguettes, hot dogs, loaded fries and plant-based options. Eat in or take away, from 5 pm.', bCarta: 'See the menu', bLlegar: 'Directions', bLlamar: 'Call', bUber: 'Order delivery on Uber Eats', cCap: 'Our menu', cT: 'The menu', nota: 'Allergies or intolerances? Ask us and we will tell you the allergens in each dish.', rT: 'Did you enjoy it?', rD: 'Your opinion helps us a lot. Leave us a Google review, it only takes a minute.', rB: 'Write a review', rV: 'Read the reviews', dCap: 'See you soon', dT: 'Find us', telD: 'Call and order to pick up', hT: 'Opening hours', abierto: 'Open now · until ', cerrado: 'Closed now', abre: 'Opens ', hoy: 'today at ', dia: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], closed: 'Closed' },
+    fr: { rTop: 'Avis', nCarta: 'Carte', nRes: 'Avis', nDonde: 'Nous trouver', tag: 'Burgers · Kebab · Frites garnies', h1: 'Burgers, kebabs et frites garnies à La Laguna', lead: 'Burgers, kebab dürüm, croissants, sandwichs, hot-dogs, frites garnies et options végétales. Sur place ou à emporter, dès 17 h.', bCarta: 'Voir la carte', bLlegar: 'Itinéraire', bLlamar: 'Appeler', bUber: 'Livraison avec Uber Eats', cCap: 'Notre carte', cT: 'La carte', nota: 'Allergies ou intolérances ? Demandez-nous les allergènes de chaque plat.', rT: 'Vous avez aimé ?', rD: 'Votre avis nous aide beaucoup. Laissez-nous un avis sur Google, cela ne prend qu’une minute.', rB: 'Écrire un avis', rV: 'Lire les avis', dCap: 'À bientôt', dT: 'Nous trouver', telD: 'Appelez pour commander à emporter', hT: 'Horaires', abierto: 'Ouvert · jusqu’à ', cerrado: 'Fermé', abre: 'Ouvre ', hoy: 'aujourd’hui à ', dia: ['Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi'], closed: 'Fermé' },
+    de: { rTop: 'Bewerten', nCarta: 'Speisekarte', nRes: 'Bewertungen', nDonde: 'Anfahrt', tag: 'Burger · Kebab · Loaded Fries', h1: 'Burger, Kebab und Loaded Fries in La Laguna', lead: 'Burger, Kebab Dürüm, Croissants, Baguettes, Hotdogs, Loaded Fries und vegetarische Gerichte. Vor Ort oder zum Mitnehmen, ab 17 Uhr.', bCarta: 'Speisekarte ansehen', bLlegar: 'Route', bLlamar: 'Anrufen', bUber: 'Lieferung über Uber Eats', cCap: 'Unsere Karte', cT: 'Speisekarte', nota: 'Allergien oder Unverträglichkeiten? Fragen Sie uns nach den Allergenen jedes Gerichts.', rT: 'Hat es Ihnen geschmeckt?', rD: 'Ihre Meinung hilft uns sehr. Hinterlassen Sie uns eine Google-Bewertung, es dauert nur eine Minute.', rB: 'Bewertung schreiben', rV: 'Bewertungen lesen', dCap: 'Bis bald', dT: 'Anfahrt', telD: 'Anrufen und zum Abholen bestellen', hT: 'Öffnungszeiten', abierto: 'Jetzt geöffnet · bis ', cerrado: 'Jetzt geschlossen', abre: 'Öffnet ', hoy: 'heute um ', dia: ['Sonntag', 'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag'], closed: 'Geschlossen' }
   };
   var ES = { abierto: 'Abierto ahora · hasta las ', cerrado: 'Cerrado ahora', abre: 'Abre ', hoy: 'hoy a las ', dia: ['Domingo', 'Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes', 'Sábado'], closed: 'Cerrado' };
   var LANGS = ['es', 'en', 'fr', 'de'];
@@ -186,10 +179,10 @@
   function carta() {
     $('#tabs').innerHTML = CARTA.map(function (c, i) { return '<button data-c="' + c.id + '" aria-pressed="' + (i === 0) + '">' + esc(c.n[li()]) + '</button>'; }).join('');
     $('#menu').innerHTML = CARTA.map(function (c) {
-      return '<div class="cat" id="c-' + c.id + '"><h3>' + esc(c.n[li()]) + '</h3><div class="items">' +
+      return '<div class="cat" id="c-' + c.id + '"><h3>' + esc(c.n[li()]) + (c.s ? ' <small>' + esc(c.s[li()]) + '</small>' : '') + '</h3><div class="items">' +
         c.it.map(function (x) {
           var d = desc(x[2]);
-          return '<div class="it"><div><b>' + esc(x[0]) + '</b>' + (d ? '<p>' + esc(d) + '</p>' : '') + '</div><span class="pr">' + eur(x[1]) + '</span></div>';
+          return '<div class="it"><div><b>' + esc(x[0]) + '</b>' + (d ? '<p>' + esc(d) + '</p>' : '') + '</div><span class="prs"><span class="pr">' + eur(x[1]) + '</span>' + (x[3] ? '<span class="pr m">' + eur(x[3]) + '</span>' : '') + '</span></div>';
         }).join('') + '</div>' + (c.x ? '<p class="xtra">' + esc(c.x[li()]) + '</p>' : '') + '</div>';
     }).join('');
   }
